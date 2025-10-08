@@ -1,0 +1,42 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: #001540;
+}
+a {
+    color:aliceblue;
+}
+#container #header{
+    width: 1500px;
+    height:396px;
+    border:2px solid white;
+    margin:auto;
+
+}
+#container #menu{
+    border:2px solid white;
+    margin-top: 20px;
+    margin-bottom:20px;
+}
+#right-content{
+    border:2px solid white;
+   
+}
+#menu ul{
+    border-right: 3px;
+    text-align:center;
+    padding: 20px;
+    background-color:#00316E;
+    padding-right: 1500px;
+    border:2px
+}
+#container #menu ul li{
+    padding-right: 1000px;
+  
+}
+#container #menu ul li a:hover{
+    
+}
+#container #menu ul li a:active{
+    text-
+}
